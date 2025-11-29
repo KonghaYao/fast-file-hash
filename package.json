@@ -1,0 +1,31 @@
+{
+    "name": "fast-file-hash",
+    "version": "1.0.1",
+    "description": "Fast file hashing with true streaming support using hash-wasm",
+    "type": "module",
+    "main": "dist/index.js",
+    "scripts": {
+        "test": "node test/performance-test.ts",
+        "test:perf": "node test/performance-test.ts",
+        "test:1gb": "TEST_SIZE=1GB bun run test/performance-test.ts",
+        "build": "tsc",
+        "dev": "vite dev",
+        "prepublish": "pnpm build"
+    },
+    "keywords": [
+        "hash",
+        "sha256",
+        "crypto",
+        "web-api"
+    ],
+    "author": "",
+    "license": "ISC",
+    "packageManager": "pnpm@10.24.0",
+    "devDependencies": {
+        "typescript": "^5.9.3",
+        "vite": "^7.2.4"
+    },
+    "dependencies": {
+        "hash-wasm": "^4.12.0"
+    }
+}
